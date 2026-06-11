@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Desa Waiheru</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+    color:#333;
+}
+
+/* HEADER */
+header{
+    background:#0066cc;
+    color:white;
+    padding:15px 50px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:bold;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav ul li a:hover{
+    color:yellow;
+}
+
+/* HERO */
+.hero{
+    background:
+    linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+    url('kantordesa.jpg');
+
+    background-size:cover;
+    background-position:center;
+    height:500px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+
+    color:white;
+}
+
+.hero h1{
+    font-size:50px;
+    margin-bottom:10px;
+}
+
+.hero p{
+    font-size:20px;
+}
+
+/* SECTION */
+section{
+    padding:60px 10%;
+}
+
+.judul{
+    text-align:center;
+    color:#0066cc;
+    margin-bottom:30px;
+}
+
+/* CARD */
+.card{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+/* STRUKTUR */
+.bagan{
+    width:100%;
+    max-width:900px;
+    display:block;
+    margin:auto;
+    border-radius:10px;
+}
+
+/* GRID */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:20px;
+}
+
+.box{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.box h3{
+    color:#0066cc;
+    margin-bottom:10px;
+}
+
+/* FOOTER */
+footer{
+    background:#0066cc;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+
+header{
+    flex-direction:column;
+}
+
+nav ul{
+    flex-direction:column;
+    text-align:center;
+}
+
+nav ul li{
+    margin:10px 0;
+}
+
+.hero h1{
+    font-size:35px;
+}
+
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+
+<div class="logo">
+    DESA WAIHERU
+</div>
+
+<nav>
+<ul>
+    <li><a href="#beranda">Beranda</a></li>
+    <li><a href="#profil">Profil Desa</a></li>
+    <li><a href="#pelayanan">Pelayanan</a></li>
+    <li><a href="#informasi">Sistem Informasi</a></li>
+</ul>
+</nav>
+
+</header>
+
+<!-- BERANDA -->
+<section class="hero" id="beranda">
+
+<div>
+    <h1>SELAMAT DATANG</h1>
+    <p>Website Sistem Informasi Desa Waiheru</p>
+</div>
+
+</section>
+
+<!-- PROFIL -->
+<section id="profil">
+
+<h2 class="judul">Profil Desa</h2>
+
+<div class="card">
+
+<h3>Visi Desa</h3>
+<p>
+Menjadi desa yang maju, mandiri, dan berbasis teknologi
+untuk meningkatkan kesejahteraan masyarakat.
+</p>
+
+<br>
+
+<h3>Misi Desa</h3>
+
+<ul>
+<li>Meningkatkan kualitas pelayanan publik.</li>
+<li>Mendorong pemanfaatan teknologi informasi.</li>
+<li>Meningkatkan partisipasi masyarakat.</li>
+<li>Mewujudkan tata kelola pemerintahan yang baik.</li>
+</ul>
+
+</div>
+
+<br><br>
+
+<h2 class="judul">Struktur Organisasi Desa</h2>
+
+<img src="bagan.jpg" alt="Bagan Organisasi Desa" class="bagan">
+
+</section>
+
+<!-- PELAYANAN -->
+<section id="pelayanan">
+
+<h2 class="judul">Pelayanan Desa</h2>
+
+<div class="grid">
+
+<div class="box">
+<h3>Pelayanan Digital</h3>
+
+<ul>
+<li>Surat Keterangan Online</li>
+<li>Administrasi Kependudukan Online</li>
+<li>Pengaduan Masyarakat</li>
+<li>Informasi Melalui Website</li>
+<li>Layanan WhatsApp Desa</li>
+</ul>
+
+</div>
+
+<div class="box">
+<h3>Pelayanan Analog</h3>
+
+<ul>
+<li>Pelayanan Langsung di Kantor Desa</li>
+<li>Pembuatan Surat Manual</li>
+<li>Konsultasi Tatap Muka</li>
+<li>Musyawarah Desa</li>
+<li>Pelayanan Administrasi Umum</li>
+</ul>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- SISTEM INFORMASI -->
+<section id="informasi">
+
+<h2 class="judul">Sistem Informasi Desa</h2>
+
+<div class="grid">
+
+<div class="box">
+
+<h3>Teknologi Informasi</h3>
+
+<p>
+Informasi desa disebarkan melalui website desa,
+media sosial, dan grup WhatsApp warga.
+</p>
+
+</div>
+
+<div class="box">
+
+<h3>Pengumuman Masjid</h3>
+
+<p>
+Informasi kegiatan desa dan pengumuman penting
+disampaikan melalui pengeras suara masjid.
+</p>
+
+</div>
+
+<div class="box">
+
+<h3>Pengumuman Tempel</h3>
+
+<p>
+Informasi desa ditempel pada papan pengumuman
+dan rumah-rumah warga.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+<h3>Desa Wattimena</h3>
+
+<p>
+Alamat : Desa Wattimena
+</p>
+
+<p>
+Email : desawattimena@gmail.com
+</p>
+
+<p>
+Telepon : (0911) 123456
+</p>
+
+<br>
+
+<p>
+© 2026 Pemerintah Desa Waiheru
+</p>
+
+</footer>
+
+</body>
+</html>
